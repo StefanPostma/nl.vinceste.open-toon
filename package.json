@@ -12,7 +12,7 @@
     "@types/node": "~22",
     "eslint": "~8.57.1",
     "eslint-config-athom": "~4.0.2",
-    "homey": "~4.6.3"
+    "homey": "~4.6.4"
   },
   "scripts": {
     "lint": "eslint --ext .js,.cjs --max-warnings 0 --ignore-path .gitignore .",
